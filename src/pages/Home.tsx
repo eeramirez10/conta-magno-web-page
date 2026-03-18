@@ -1,0 +1,27 @@
+import Header from "@/components/Header";
+import Hero from "@/components/Hero";
+import Solutions from "@/components/Solutions";
+import WhyChooseUs from "@/components/WhyChooseUs";
+import Testimonials from "@/components/Testimonials";
+import Plans from "@/components/Plans";
+import Diagnostic from "@/components/Diagnostic";
+import FAQ from "@/components/FAQ";
+import FinalCTA from "@/components/FinalCTA";
+import Footer from "@/components/Footer";
+
+export default function Home() {
+  return (
+    <div className="min-h-screen">
+      <Header />
+      <Hero />
+      <Solutions />
+      <WhyChooseUs />
+      <Testimonials />
+      <Plans />
+      <Diagnostic />
+      <FAQ />
+      <FinalCTA />
+      <Footer />
+    </div>
+  );
+}
