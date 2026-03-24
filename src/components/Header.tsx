@@ -28,16 +28,15 @@ export default function Header() {
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-20 lg:h-24">
-          <a href="#" className="flex items-center gap-3" aria-label="Ir al inicio de Conta Magno">
+        <div className="flex items-center lg:justify-around justify-between h-25 ">
+
+          
+          <a href="#" aria-label="Ir al inicio de Conta Magno">
             <img
               src="/logo-conta-magno-positive.svg"
               alt="Logo de Conta Magno"
-              className="w-20 h-20 lg:w-24 lg:h-24"
+              className="w-32 h-32"
             />
-            <span className="text-xl font-bold" style={{ color: "#0d2045" }}>
-              Conta<span style={{ color: "#1565C0" }}>Magno</span>
-            </span>
           </a>
 
           <nav className="hidden lg:flex items-center gap-8">
