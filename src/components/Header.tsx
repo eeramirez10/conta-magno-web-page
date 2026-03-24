@@ -18,6 +18,9 @@ export default function Header() {
   const navItems = [
     { label: "Servicios", href: "#soluciones" },
     { label: "Soluciones", href: "#por-que-elegirnos" },
+    { label: "Finanzas", href: "#finanzas" },
+    { label: "Impuestos", href: "#impuestos" },
+    { label: "Estrategia Fiscal", href: "#estrategia-fiscal" },
     { label: "Planes", href: "#planes" },
     { label: "FAQ", href: "#faq" },
     { label: "Contacto", href: "#contacto" },

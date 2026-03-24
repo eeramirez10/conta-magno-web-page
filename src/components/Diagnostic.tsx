@@ -3,32 +3,46 @@ const WA_MESSAGE = encodeURIComponent(
 );
 const WA_URL = `https://wa.me/5200000000000?text=${WA_MESSAGE}`;
 
-const questions = [
-  {
-    icon: "📊",
-    question: "¿Conoces tus márgenes de utilidad?",
-    desc: "Saber cuánto ganas realmente en cada venta es clave para tomar decisiones.",
-  },
-  {
-    icon: "📈",
-    question: "¿Sabes cuál es tu EBITDA?",
-    desc: "El EBITDA revela la salud operativa real de tu negocio.",
-  },
-  {
-    icon: "⚖️",
-    question: "¿Tienes claro tu punto de equilibrio?",
-    desc: "Conocer cuánto debes vender para no perder es fundamental.",
-  },
-  {
-    icon: "🚀",
-    question: "¿Tu negocio crece o solo factura más?",
-    desc: "Crecer en ventas sin rentabilidad puede destruir tu negocio.",
-  },
+const impactQuestions = [
+  "¿Conoces tus márgenes de utilidad?",
+  "¿Sabes cuál es tu EBITDA?",
+  "¿Tienes claro tu punto de equilibrio?",
+  "¿Sabes cuánto puedes crecer sin afectar tu flujo de efectivo?",
+  "¿Tus números te ayudan a tomar decisiones o solo registras ventas?",
+  "¿Tu negocio crece o solo trabaja para pagar cuentas?",
+  "¿Sabes realmente cuánto ganas después de todos tus gastos?",
+  "¿Dónde se está yendo el dinero?",
+  "¿Tu negocio está creciendo o solo facturando más?",
+];
+
+const impactStatements = [
+  "La realidad es que muchos negocios operan sin entender sus números.",
+  "Te ayudamos a entender las finanzas de tu negocio y a tomar decisiones con datos reales.",
+  "Servicios para personas físicas con actividad empresarial y pequeños negocios."
+];
+
+const services = [
+  "Análisis de rentabilidad",
+  "Cálculo de márgenes y EBITDA",
+  "Diagnóstico financiero del negocio",
+  "Estrategias para mejorar utilidades",
+  "Organización y control financiero",
+  "Mejora del flujo de efectivo",
+  "Toma de decisiones financieras con información clara",
+  "Optimización de costos",
+  "Estrategia financiera para crecer",
+  "Control financiero y crecimiento sostenible",
+];
+
+const suggestions = [
+  "Tu negocio necesita más que ventas: necesita estrategia financiera.",
+  "No tomes decisiones a ciegas. Entiende tus números y haz crecer tu negocio.",
+  "Convierte tus números en decisiones inteligentes.",
 ];
 
 export default function Diagnostic() {
   return (
-    <section className="py-20 lg:py-28 bg-white">
+    <section id="finanzas" className="py-20 lg:py-28" style={{ background: "#F3F4F8" }}>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
           <div
@@ -46,21 +60,54 @@ export default function Diagnostic() {
           </p>
         </div>
 
-        <div className="grid sm:grid-cols-2 gap-5 mb-12">
-          {questions.map((q) => (
-            <div
-              key={q.question}
-              className="flex gap-4 p-5 rounded-xl border transition-all hover:shadow-md"
-              style={{ border: "1px solid rgba(0,0,0,0.08)", background: "#F8F9FF" }}
-            >
-              <div className="text-2xl flex-shrink-0">{q.icon}</div>
-              <div>
-                <h4 className="font-bold text-sm mb-1" style={{ color: "#1F2240" }}>{q.question}</h4>
-                <p className="text-xs text-gray-500">{q.desc}</p>
-              </div>
-            </div>
-          ))}
-        </div>
+        <article className="mb-12">
+          <p className="text-base sm:text-lg leading-relaxed mb-6" style={{ color: "#1F2240" }}>
+            Muchos negocios venden, pero no saben si realmente están ganando dinero.
+          </p>
+
+          <ul className="space-y-3 mb-8">
+            {impactQuestions.map((question) => (
+              <li key={question} className="flex items-start gap-3">
+                <span className="text-blue-700 font-bold leading-none mt-0.5" aria-hidden="true">
+                  •
+                </span>
+                <span className="text-sm sm:text-base font-semibold" style={{ color: "#1F2240" }}>
+                  {question}
+                </span>
+              </li>
+            ))}
+          </ul>
+
+          <div className="space-y-3 mb-8">
+            {impactStatements.map((statement) => (
+              <p key={statement} className="text-sm sm:text-base text-gray-700 leading-relaxed">
+                {statement}
+              </p>
+            ))}
+          </div>
+
+          <p className="text-sm sm:text-base font-semibold mb-4" style={{ color: "#1F2240" }}>
+            Servicios para personas físicas con actividad empresarial y pequeños negocios:
+          </p>
+          <ul className="space-y-2 mb-8">
+            {services.map((service) => (
+              <li key={service} className="flex items-start gap-3">
+                <span className="text-green-600 font-bold leading-none mt-0.5" aria-hidden="true">
+                  ✓
+                </span>
+                <span className="text-sm sm:text-base text-gray-700">{service}</span>
+              </li>
+            ))}
+          </ul>
+
+          <div className="space-y-3">
+            {suggestions.map((item) => (
+              <p key={item} className="text-sm sm:text-base font-semibold leading-relaxed" style={{ color: "#1F2240" }}>
+                {item}
+              </p>
+            ))}
+          </div>
+        </article>
 
         <div
           className="rounded-2xl p-8 lg:p-12 text-center"

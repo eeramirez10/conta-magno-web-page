@@ -28,8 +28,8 @@ export default function Hero() {
             </div>
 
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight mb-6" style={{ color: "#EAF0FF" }}>
-              Tu contabilidad,{" "}
-              <span className="text-accent-green">clara y sin estrés</span>
+              Cuidamos tus impuestos y{" "}
+              <span className="text-accent-green">fortalecemos tus finanzas.</span>
             </h1>
 
             <p className="text-lg lg:text-xl leading-relaxed mb-8" style={{ color: "rgba(234, 240, 255, 0.75)" }}>

@@ -2,6 +2,8 @@ import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import Solutions from "@/components/Solutions";
 import WhyChooseUs from "@/components/WhyChooseUs";
+import Taxes from "@/components/Taxes";
+import Impuestos from "@/components/Impuestos";
 import Testimonials from "@/components/Testimonials";
 import Plans from "@/components/Plans";
 import Diagnostic from "@/components/Diagnostic";
@@ -16,9 +18,11 @@ export default function Home() {
       <Hero />
       <Solutions />
       <WhyChooseUs />
+      <Diagnostic />
+      <Impuestos />
+      <Taxes />
       <Testimonials />
       <Plans />
-      <Diagnostic />
       <FAQ />
       <FinalCTA />
       <Footer />
