@@ -11,6 +11,7 @@ export default function Header() {
   }, []);
 
   const navItems = [
+    { label: "Nicho", href: "#nicho" },
     { label: "Servicios", href: "#soluciones" },
     { label: "Soluciones", href: "#por-que-elegirnos" },
     { label: "Finanzas", href: "#finanzas" },

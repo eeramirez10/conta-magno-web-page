@@ -1,5 +1,6 @@
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
+import NicheFocus from "@/components/NicheFocus";
 import Solutions from "@/components/Solutions";
 import WhyChooseUs from "@/components/WhyChooseUs";
 import Taxes from "@/components/Taxes";
@@ -17,6 +18,7 @@ export default function Home() {
     <div className="min-h-screen">
       <Header />
       <Hero />
+      <NicheFocus />
       <Solutions />
       <WhyChooseUs />
       <Diagnostic />
