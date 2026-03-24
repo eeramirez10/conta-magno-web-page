@@ -33,15 +33,13 @@ export default function Header() {
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-16 lg:h-20">
-          <a href="#" className="flex items-center gap-2">
-            <div className="w-8 h-8 rounded-lg flex items-center justify-center" style={{ background: "linear-gradient(135deg, #1565C0, #1976D2)" }}>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="#16F2A5" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-                <path d="M2 17L12 22L22 17" stroke="#16F2A5" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-                <path d="M2 12L12 17L22 12" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-              </svg>
-            </div>
+        <div className="flex items-center justify-between h-20 lg:h-24">
+          <a href="#" className="flex items-center gap-3" aria-label="Ir al inicio de Conta Magno">
+            <img
+              src="/logo-conta-magno-positive.svg"
+              alt="Logo de Conta Magno"
+              className="w-20 h-20 lg:w-24 lg:h-24"
+            />
             <span className="text-xl font-bold" style={{ color: "#0d2045" }}>
               Conta<span style={{ color: "#1565C0" }}>Magno</span>
             </span>

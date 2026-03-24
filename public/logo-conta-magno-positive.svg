@@ -1,0 +1,20 @@
+<svg width="800" height="800" viewBox="0 0 800 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <path id="ringTextPath" d="M400 180a220 220 0 1 1 0 440a220 220 0 1 1 0-440" />
+  </defs>
+
+  <circle cx="400" cy="400" r="272" stroke="#162840" stroke-width="2.4" />
+  <circle cx="400" cy="400" r="170" stroke="#162840" stroke-width="2.2" />
+
+  <text fill="#162840" font-family="'Times New Roman', Georgia, serif" font-size="58" font-weight="800" dominant-baseline="middle">
+    <textPath href="#ringTextPath" startOffset="50%" text-anchor="middle" textLength="1305" lengthAdjust="spacing">
+      CONTA MAGNO • ASESOR FISCAL
+    </textPath>
+  </text>
+
+  <text x="400" y="400" text-anchor="middle" dominant-baseline="middle" fill="#162840" font-family="'Times New Roman', Georgia, serif" font-size="150" font-weight="800">
+    CM
+  </text>
+
+  <line x1="328" y1="470" x2="472" y2="470" stroke="#162840" stroke-width="3" />
+</svg>
