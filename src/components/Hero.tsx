@@ -12,8 +12,29 @@ const metrics = [
 
 export default function Hero() {
   return (
-    <section id="inicio" className="bg-dark-hero pt-24 lg:pt-32 pb-0 overflow-hidden">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="inicio" className="relative min-h-[100dvh] pt-28 lg:pt-36 pb-0 overflow-hidden">
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 z-0 bg-center bg-cover md:bg-fixed"
+        style={{ backgroundImage: "url('/hero-fiscal-bg-real.jpg')" }}
+      />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 z-0"
+        style={{
+          background:
+            "linear-gradient(120deg, rgba(10, 22, 40, 0.92) 0%, rgba(13, 32, 69, 0.88) 45%, rgba(16, 48, 96, 0.75) 100%)",
+        }}
+      />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-x-0 bottom-0 z-0 h-48"
+        style={{
+          background: "linear-gradient(to bottom, rgba(10, 22, 40, 0) 0%, rgba(10, 22, 40, 0.92) 100%)",
+        }}
+      />
+
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center py-16 lg:py-24">
           <div>
             <div
