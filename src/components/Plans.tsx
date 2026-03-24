@@ -5,54 +5,49 @@ const WA_URL = `https://wa.me/5200000000000?text=${WA_MESSAGE}`;
 
 const plans = [
   {
-    name: "Paquete Básico",
-    price: "Desde $800",
-    period: "/mes",
-    desc: "Para personas físicas con necesidades contables básicas.",
+    name: "Básico",
+    price: "$800 – $1,000",
+    period: "",
+    desc: "Ideal para iniciar y mantener tus obligaciones esenciales al día.",
     features: [
-      "Contabilidad mensual",
-      "Cálculo y presentación de impuestos",
-      "Asesoría contable y fiscal",
-      "Atención por WhatsApp",
-      "Facturación electrónica",
+      "Declaraciones mensuales",
+      "Cumplimiento fiscal",
+      "Soporte básico",
     ],
     cta: "Solicitar por WhatsApp",
     featured: false,
+    dotColor: "#22C55E",
   },
   {
-    name: "Paquete Integral",
-    price: "Desde $1,800",
-    period: "/mes",
-    desc: "La solución completa para PFAE y pequeños negocios.",
+    name: "Intermedio",
+    price: "$1,200 – $1,500",
+    period: "",
+    desc: "Para quienes buscan asesoría mensual y optimización fiscal básica.",
     features: [
-      "Contabilidad mensual completa",
-      "Cálculo y presentación de impuestos",
-      "Presentación de estados financieros",
-      "Asesoría contable, fiscal y financiera",
-      "Análisis de márgenes y EBITDA",
-      "Control de flujo de efectivo",
-      "Video llamadas ilimitadas",
+      "Todo lo anterior",
+      "Asesoría mensual",
+      "Revisión de gastos",
+      "Optimización fiscal básica",
     ],
     cta: "Solicitar por WhatsApp",
     featured: true,
-    badge: "Más popular",
+    badge: "Recomendado",
+    dotColor: "#FACC15",
   },
   {
-    name: "Plan Personalizado",
-    price: "A medida",
+    name: "Premium",
+    price: "$1,800 – $2,500",
     period: "",
-    desc: "Para necesidades especiales o negocios en crecimiento que requieren soluciones únicas.",
+    desc: "Acompañamiento estratégico para fortalecer tus finanzas y crecer con control.",
     features: [
-      "Todo lo del Paquete Integral",
-      "Planeación fiscal estratégica",
-      "Seguro de Gastos Médicos Mayores",
-      "Plan Personal de Retiro (PPR)",
-      "Seguro de Hombre Clave",
-      "Vale de Gasolina Empresarial",
-      "Arrendamiento Puro",
+      "Todo lo anterior",
+      "Planeación fiscal",
+      "Estrategia financiera",
+      "Acompañamiento personalizado",
     ],
-    cta: "Contactar por WhatsApp",
+    cta: "Solicitar por WhatsApp",
     featured: false,
+    dotColor: "#EF4444",
   },
 ];
 
@@ -107,7 +102,14 @@ export default function Plans() {
               )}
 
               <div className="mb-6">
-                <h3 className="text-xl font-bold mb-2" style={{ color: "#EAF0FF" }}>{p.name}</h3>
+                <h3 className="text-xl font-bold mb-2 flex items-center gap-2" style={{ color: "#EAF0FF" }}>
+                  <span
+                    aria-hidden="true"
+                    className="inline-block w-4 h-4 rounded-full"
+                    style={{ background: p.dotColor }}
+                  />
+                  {p.name}
+                </h3>
                 <p className="text-sm mb-4" style={{ color: "rgba(234, 240, 255, 0.55)" }}>{p.desc}</p>
                 <div className="flex items-baseline gap-1">
                   <span
