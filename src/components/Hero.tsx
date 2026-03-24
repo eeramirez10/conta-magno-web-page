@@ -15,8 +15,8 @@ export default function Hero() {
     <section id="inicio" className="relative min-h-[100dvh] pt-28 lg:pt-36 pb-0 overflow-hidden">
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 z-0 bg-center bg-cover md:bg-fixed"
-        style={{ backgroundImage: "url('/hero-fiscal-bg-real.jpg')" }}
+        className="pointer-events-none absolute inset-0 z-0 bg-center bg-cover bg-fixed"
+        style={{ backgroundImage: "url('/hero-fiscal-bg-real.jpg')", backgroundAttachment: "fixed" }}
       />
       <div
         aria-hidden="true"

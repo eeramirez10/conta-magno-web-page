@@ -10,11 +10,8 @@ export default function Footer() {
               <img
                 src="/logo-conta-magno-negative.svg"
                 alt="Logo de Conta Magno"
-                className="w-20 h-20 lg:w-24 lg:h-24"
+                className="w-20 h-20 lg:w-32 lg:h-32"
               />
-              <span className="text-xl font-bold text-white">
-                Conta<span style={{ color: "#90CAF9" }}>Magno</span>
-              </span>
             </div>
             <p className="text-sm leading-relaxed max-w-xs" style={{ color: "rgba(234, 240, 255, 0.5)" }}>
               Despacho contable y fiscal en México. Cumplimiento fiscal, claridad contable, estrategia financiera y protección patrimonial.
