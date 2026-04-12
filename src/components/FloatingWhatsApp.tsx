@@ -1,10 +1,11 @@
 import { useCallback, type MouseEvent } from "react";
 import { motion, useMotionValue, useSpring, useTransform } from "framer-motion";
+import { envs } from "@/config/envs";
 
 const WA_MESSAGE = encodeURIComponent(
   "Hola, soy persona física/pequeño negocio y me interesa recibir asesoría contable, fiscal y financiera. ¿Me pueden orientar y ayudar a agendar una video llamada?"
 );
-const WA_URL = `https://wa.me/5200000000000?text=${WA_MESSAGE}`;
+const WA_URL = `https://wa.me/${envs.WA_NUMBER}?text=${WA_MESSAGE}`;
 
 export default function FloatingWhatsApp() {
   const pointerX = useMotionValue(0);
